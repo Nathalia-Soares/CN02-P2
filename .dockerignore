@@ -1,0 +1,16 @@
+node_modules
+.next
+.git
+.gitignore
+.env*
+!.env.example
+credentials
+*.md
+Dockerfile
+.dockerignore
+deploy
+terminals
+agent-transcripts
+mcps
+.vscode
+.cursor
